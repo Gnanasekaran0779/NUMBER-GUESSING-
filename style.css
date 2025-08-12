@@ -1,0 +1,89 @@
+/* Import a clean and versatile font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;600&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Center the game container */
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #4a98f7;
+}
+
+/* Style the container with shadow and rounded corners */
+.container {
+  background: #fff;
+  padding: 3rem 2rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo styling */
+.logo {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 2rem;
+}
+
+/* Start button styles */
+.button {
+  display: inline-block;
+  padding: 0.8rem 2rem;
+  background: #4a98f7;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 500;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.1s;
+}
+
+/* Hover and active button effects */
+.button:hover {
+  background: #3c80db;
+}
+
+.button:active {
+  transform: scale(0.98);
+}
+
+/* Ensure consistent box-sizing across all elements */
+* {
+  box-sizing: border-box;
+}
+
+/* Style both input and button the same */
+input#num,
+  button, /* or .button if you're using a div styled as button */
+  .button {
+  display: inline-block;
+  padding: 10px 15px;
+  font-size: 16px;
+  font-family: inherit;
+  border: 1px solid lightgray; /* use transparent for matching with background */
+  border-radius: 4px;
+  -webkit-appearance: none;
+  line-height: normal; /* helps with cross-browser consistency */
+}
+
+/* Specific tweaks for buttons to match input height exactly */
+.button {
+  background-color: #4a98f7;
+  color: #fff;
+  border: 1px solid transparent; /* ensures the height matches the input */
+}
+
+/* Firefox-specific fix for inner button padding */
+.button::-moz-focus-inner {
+  border: 0;
+  padding: 0;
+}
